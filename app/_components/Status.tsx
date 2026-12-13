@@ -41,7 +41,7 @@ export const Status = () => {
               </div>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div className="grid grid-cols-1 gap-6">
               {/* Studio Inpulsion */}
               <div className="group relative p-6 rounded-[2rem] bg-white border-2 border-zinc-100 hover:border-[hsl(var(--brand-purple))]/40 hover:shadow-xl hover:shadow-[hsl(var(--brand-purple))]/10 transition-all duration-500 flex flex-col gap-5">
                 <div className="flex items-start gap-4 h-14">
@@ -76,7 +76,7 @@ export const Status = () => {
                 </div>
               </div>
 
-              {/* OREBTECH */}
+              {/* OREBTECH masqué temporairement — retirer ce commentaire pour réafficher
               <div className="group relative p-6 rounded-[2rem] bg-white border-2 border-zinc-100 hover:border-[hsl(var(--brand-yellow))]/60 hover:shadow-xl hover:shadow-[hsl(var(--brand-yellow))]/10 transition-all duration-500 flex flex-col gap-5">
                 <div className="flex items-start gap-4 h-14">
                   <div className="w-14 h-14 rounded-2xl border border-zinc-100 bg-white p-2 flex shrink-0 items-center justify-center overflow-hidden shadow-sm">
@@ -109,6 +109,7 @@ export const Status = () => {
                   </p>
                 </div>
               </div>
+              */}
             </div>
           </div>
 

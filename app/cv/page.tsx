@@ -4,24 +4,28 @@ import { PrintButton } from "./_print-button";
 
 export const metadata: Metadata = {
   title: "CV — Alexandre d'ALMEIDA • Développeur Full-Stack Next.js & IA",
+  // OREBTECH masqué temporairement — ancienne version :
+  // description:
+  //   "Curriculum Vitae d'Alexandre d'ALMEIDA, Développeur Full-Stack spécialisé Next.js, ASP.NET Core et IA. Fondateur d'OREBTECH. 7 ans d'expérience.",
   description:
-    "Curriculum Vitae d'Alexandre d'ALMEIDA, Développeur Full-Stack spécialisé Next.js, ASP.NET Core et IA. Fondateur d'OREBTECH. 7 ans d'expérience.",
+    "Curriculum Vitae d'Alexandre d'ALMEIDA, Développeur Full-Stack spécialisé Next.js, ASP.NET Core et IA. 7 ans d'expérience.",
 };
 
 const NAVY = "#1c2d45";
 const TEAL = "#1a7090";
 
 const EXPERIENCES = [
-  {
-    company: "OREBTECH",
-    role: "Lead Dev & Fondateur",
-    period: "2025 — Présent",
-    bullets: [
-      "Création d'un studio de développement SaaS & IA sur mesure",
-      "Développement et lancement de GestiPro, Wotelo et Goshen",
-      "Intégration d'IA générative (OpenAI, Claude API, LangChain, RAG)",
-    ],
-  },
+  // OREBTECH masqué temporairement
+  // {
+  //   company: "OREBTECH",
+  //   role: "Lead Dev & Fondateur",
+  //   period: "2025 — Présent",
+  //   bullets: [
+  //     "Création d'un studio de développement SaaS & IA sur mesure",
+  //     "Développement et lancement de GestiPro, Wotelo et Goshen",
+  //     "Intégration d'IA générative (OpenAI, Claude API, LangChain, RAG)",
+  //   ],
+  // },
   {
     company: "Studio Inpulsion",
     role: "Consultant Full-Stack JS",
@@ -208,8 +212,12 @@ export default function CVPage() {
               Développeur Full-Stack avec <strong>7 ans d&apos;expérience</strong> en conception de SaaS
               performants et d&apos;applications métier. Expert <strong>Next.js</strong>,{" "}
               <strong>ASP.NET Core</strong> et intégration d&apos;<strong>IA générative</strong> (OpenAI,
-              Claude API, LangChain, RAG). Fondateur d&apos;<strong>OREBTECH</strong>, un studio de
-              développement de produits digitaux. Basé au Bénin, disponible en remote pour
+              Claude API, LangChain, RAG).
+              {/* OREBTECH masqué temporairement :
+              Fondateur d&apos;<strong>OREBTECH</strong>, un studio de
+              développement de produits digitaux.
+              */}{" "}
+              Basé au Bénin, disponible en remote pour
               des clients internationaux.
             </p>
           </CvSection>

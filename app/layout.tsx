@@ -19,7 +19,9 @@ export const metadata: Metadata = {
   description: "Développeur Full-Stack spécialisé Next.js, ASP.NET Core et IA. Je construis des SaaS performants et des solutions digitales à fort ROI pour les entrepreneurs.",
   openGraph: {
     title: "Alexandre d'ALMEIDA • Développeur Full-Stack Next.js & IA",
-    description: "Développeur Full-Stack — Next.js, ASP.NET Core, IA générative. Fondateur d'OREBTECH. Basé au Bénin, disponible en remote.",
+    // OREBTECH masqué temporairement — ancienne version :
+    // description: "Développeur Full-Stack — Next.js, ASP.NET Core, IA générative. Fondateur d'OREBTECH. Basé au Bénin, disponible en remote.",
+    description: "Développeur Full-Stack — Next.js, ASP.NET Core, IA générative. Basé au Bénin, disponible en remote.",
     url: SITE_URL,
     siteName: "Alexandre d'ALMEIDA",
     images: [
@@ -70,12 +72,16 @@ const jsonLd = {
         "https://www.linkedin.com/in/alexandre-dalmeida-495277121/",
       ],
       knowsAbout: ["Next.js", "ASP.NET Core", "Intelligence Artificielle", "SaaS", "n8n", "React", "C#", "TypeScript"],
-      description: "Développeur Full-Stack spécialisé Next.js, ASP.NET Core et IA. Fondateur d'OREBTECH, basé au Bénin.",
+      // OREBTECH masqué temporairement — ancienne version :
+      // description: "Développeur Full-Stack spécialisé Next.js, ASP.NET Core et IA. Fondateur d'OREBTECH, basé au Bénin.",
+      description: "Développeur Full-Stack spécialisé Next.js, ASP.NET Core et IA, basé au Bénin.",
     },
     {
       "@type": "ProfessionalService",
       "@id": `${SITE_URL}/#service`,
-      name: "OREBTECH – Studio de développement SaaS & IA",
+      // OREBTECH masqué temporairement — ancienne version :
+      // name: "OREBTECH – Studio de développement SaaS & IA",
+      name: "Alexandre d'ALMEIDA – Développement SaaS & IA",
       url: SITE_URL,
       founder: { "@id": `${SITE_URL}/#person` },
       serviceType: ["Développement Web", "Applications SaaS", "Intégration IA", "Automatisation n8n", "Infrastructure Cloud"],
